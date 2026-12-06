@@ -7,6 +7,7 @@ Book Haven is a responsive online bookstore front end built with React for **CSC
 
 ## Features
 
+
 - **Home page** with a hero section, featured books and a short story section
 - **Books page** with live search by title or author, and sorting by title or price
 - **Dynamic book page** at `/books/:id` showing the cover, description, price, quantity selector and related books
@@ -18,16 +19,15 @@ Book Haven is a responsive online bookstore front end built with React for **CSC
 - **Saved cart:** the cart is stored in the browser, so it survives a page refresh
 
 ## Technologies
-
-| Area | Tools |
-|---|---|
-| Framework | React 19 (Create React App) |
-| Routing | React Router 7 |
-| Styling | Plain CSS with shared design variables (no CSS framework) |
-| State | React Context for the shopping cart |
-| Fonts | Playfair Display and Inter (Google Fonts) |
-| Version control | Git and GitHub |
-| Hosting | Vercel |
+| Area      | Tools 
+|--- --  -- |---     
+| Framework | React 19 (Create React App) 
+| Routing   | React Router 7 
+| Styling   | Plain CSS with shared design variables (no CSSframework) 
+| State           | React Context for the shopping cart 
+| Fonts           | Playfair Display and Inter (Google Fonts) 
+| Version control | Git and GitHub 
+| Hosting         | Vercel 
 
 ## Screenshots
 
@@ -112,12 +112,13 @@ This is a front-end project. The book catalogue is stored in the app, orders and
 
 - Fonts: [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) and [Inter](https://fonts.google.com/specimen/Inter) from Google Fonts
 - Icons: simple outline icons drawn as inline SVG
-- Book covers: [ADD WHERE THE COVER IMAGES CAME FROM]
-- Photographs (bookstore, reading corner, bookshelf): [ADD THE SOURCE OR TOOL USED TO CREATE THEM]
+- Book covers: Google +  generated with ai tool for this educational project
+- Photographs (bookstore, reading corner, bookshelf):  downloaded from google 
 
 ## Team
 
 | Name | Contribution |
 |---|---|
-| Roupina Allous | [What Roupina worked on] |
-| Rita Tchobanian | [What Rita worked on] |
+| Roupina Allous |  Navbar, footer, home page, cart and checkout, GitHub and Vercel deployment |
+| Rita Tchobanian |Books page, book details page, About, Services and Contact pages |
+ Both: README, planning, testing
