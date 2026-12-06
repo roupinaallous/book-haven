@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import './Cart.css';
+import '../styles/pages/Cart.css';
 import { useCart, money } from '../context/CartContext';
 
 const FREE_SHIPPING_AT = 50;

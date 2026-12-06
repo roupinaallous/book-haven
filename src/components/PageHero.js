@@ -1,5 +1,5 @@
 import React from 'react';
-import './PageHero.css';
+import '../styles/components/PageHero.css';
 
 function PageHero({ eyebrow, title, text }) {
   return (

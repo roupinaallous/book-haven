@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
-import './Navbar.css';
+import '../styles/components/Navbar.css';
 
 const links = [
   { to: '/', label: 'Home' },

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import './BookDetails.css';
+import '../styles/pages/BookDetails.css';
 import { books } from '../data/booksData';
 import { useCart, money } from '../context/CartContext';
 

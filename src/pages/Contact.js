@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './Contact.css';
+import '../styles/pages/Contact.css';
 import PageHero from '../components/PageHero';
 import Icon from '../components/Icon';
 

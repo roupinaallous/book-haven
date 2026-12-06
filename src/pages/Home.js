@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './Home.css';
+import '../styles/pages/Home.css';
 import { books } from '../data/booksData';
 import room from '../assets/Room.jpeg';
 import reading from '../assets/reading.jpeg';

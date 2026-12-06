@@ -73,7 +73,7 @@
   padding: 80px 0 120px;
   background:
     linear-gradient(90deg, rgba(43, 29, 22, 0.93) 0%, rgba(43, 29, 22, 0.72) 48%, rgba(43, 29, 22, 0.2) 100%),
-    url('../assets/bookstore.jpg') center / cover no-repeat;
+    url('../../assets/bookstore.jpg') center / cover no-repeat;
 }
 
 .home-hero__content {
@@ -299,7 +299,7 @@
   text-align: center;
   background:
     linear-gradient(rgba(43, 29, 22, 0.78), rgba(43, 29, 22, 0.78)),
-    url('../assets/shelf.jpeg') center / cover no-repeat;
+    url('../../assets/shelf.jpeg') center / cover no-repeat;
 }
 
 .home-banner h2 {
@@ -337,7 +337,7 @@
     padding: 64px 0 110px;
     background:
       linear-gradient(180deg, rgba(43, 29, 22, 0.8) 0%, rgba(43, 29, 22, 0.9) 100%),
-      url('../assets/bookstore.jpg') center / cover no-repeat;
+      url('../../assets/bookstore.jpg') center / cover no-repeat;
   }
   .home-perks { grid-template-columns: 1fr; margin-top: -56px; }
   .home-section { padding-top: 72px; }

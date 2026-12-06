@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './About.css';
+import '../styles/pages/About.css';
 import PageHero from '../components/PageHero';
 import Icon from '../components/Icon';
 import storeImg from '../assets/about.jpg';
