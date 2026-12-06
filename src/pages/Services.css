@@ -1,0 +1,188 @@
+.services {
+  background: var(--cream);
+  color: var(--espresso);
+}
+
+.svc-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 24px 0;
+}
+
+.svc-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8a6a1f;
+}
+
+.services h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.svc-head { margin-bottom: 36px; }
+
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.svc-card {
+  padding: 32px 28px;
+  background: #fff;
+  border-radius: 16px;
+  border-top: 4px solid transparent;
+  box-shadow: 0 4px 14px rgba(43, 29, 22, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.svc-card:hover {
+  transform: translateY(-5px);
+  border-top-color: var(--gold);
+  box-shadow: 0 16px 30px rgba(43, 29, 22, 0.14);
+}
+
+.svc-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background: var(--cream);
+  color: var(--espresso);
+}
+
+.svc-card h3 { margin: 0 0 8px; font-size: 1.25rem; }
+.svc-card p { margin: 0; line-height: 1.65; color: #6b5547; }
+
+
+.svc-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.svc-steps li {
+  position: relative;
+  padding-top: 70px;
+  counter-increment: step;
+}
+
+.svc-steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--espresso);
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.svc-steps li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 23px;
+  left: 60px;
+  right: -12px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), rgba(201, 162, 75, 0.15));
+}
+
+.svc-steps h3 { margin: 0 0 6px; font-size: 1.2rem; }
+.svc-steps p { margin: 0; line-height: 1.6; color: #6b5547; }
+
+
+.svc-faq { max-width: 860px; }
+
+.svc-faq details {
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(43, 29, 22, 0.06);
+}
+
+.svc-faq summary {
+  position: relative;
+  padding: 20px 56px 20px 24px;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.svc-faq summary::-webkit-details-marker { display: none; }
+
+.svc-faq summary::after {
+  content: '+';
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: #8a6a1f;
+  transition: transform 0.2s ease;
+}
+
+.svc-faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.svc-faq summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 14px; }
+.svc-faq details p { margin: 0; padding: 0 24px 22px; line-height: 1.7; color: #6b5547; }
+
+
+.svc-cta {
+  margin-top: 96px;
+  padding: 80px 24px;
+  text-align: center;
+  background: var(--espresso);
+}
+
+.svc-cta h2 { color: var(--cream); }
+.svc-cta p { margin: 0 0 28px; color: rgba(245, 238, 230, 0.8); }
+
+.svc-btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--espresso);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.svc-btn:hover { background: #d9b45e; transform: translateY(-2px); }
+.svc-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+@media (max-width: 960px) {
+  .svc-grid { grid-template-columns: repeat(2, 1fr); }
+  .svc-steps { grid-template-columns: repeat(2, 1fr); row-gap: 36px; }
+  .svc-steps li::after { display: none; }
+}
+
+@media (max-width: 600px) {
+  .svc-section { padding-top: 64px; }
+  .svc-grid, .svc-steps { grid-template-columns: 1fr; }
+  .svc-cta { margin-top: 72px; padding: 64px 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-card, .svc-btn, .svc-faq summary::after { transition: none; }
+}
